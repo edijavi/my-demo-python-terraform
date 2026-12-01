@@ -19,4 +19,4 @@ USER appuser
 EXPOSE 8080
 
 # Use gunicorn with uvicorn workers for production
-CMD ["gunicorn", "-k", "uvicorn.workers.UvicornWorker", "-w", "2", "-b", "0.0.0.0:8080", "app:app"]
+CMD ["gunicorn", "-k", "uvicorn_worker.UvicornWorker", "-w", "2", "-b", "0.0.0.0:8080", "app:app"]
